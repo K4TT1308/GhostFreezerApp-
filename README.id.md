@@ -57,10 +57,24 @@ Tekan tab **Pengecualian**, cari app-nya, geser tombolnya sampai biru. App itu *
 - **Kok tidak ada yang terjadi?** Cek dua hal: switch kanan atas sudah **biru**, dan ada tulisan **● daemon berjalan**. Kalau masih tidak jalan, coba **reboot** lalu cek lagi.
 - **Ada app yang jadi error setelah dibangunkan?** Masukkan app itu ke tab **Pengecualian**.
 - **Mau berhenti memakainya?** Matikan switch kanan atas, atau matikan modulnya di KernelSU.
+- **Mau ganti bahasa?** Tekan ikon pengaturan (gir) di pojok kanan atas, lalu pilih **Bahasa**: Otomatis, Indonesia, atau English.
 - **Bingung dengan menu Pengaturan?** Biarkan saja seperti semula. Pengaturan bawaannya sudah pas.
 - **Ada yang rusak?** Buka **Pengaturan (ikon gir) → Salin laporan**, lalu kirim hasilnya ke aku di Telegram atau tulis di tab Issues.
 
 > Pakai **Magisk** atau **APatch**? Cara pasangnya sama (Modul → pasang dari penyimpanan → reboot). Bedanya, Magisk tidak punya WebUI bawaan, jadi buka WebUI-nya lewat aplikasi **MMRL**.
+
+## Tampilan aplikasi
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><img src="ss-game.png" width="240"><br><b>Game</b><br>Tambah game yang diinginkan.</td>
+    <td align="center" width="50%"><img src="ss-freeze.png" width="240"><br><b>Freeze</b><br>Tambahkan aplikasi yang ingin dibekukan saat bermain game.</td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="ss-except.png" width="240"><br><b>Pengecualian</b><br>Pilih app yang ingin tetap berjalan walau sedang bermain game.</td>
+    <td align="center" width="50%"><img src="ss-settings.png" width="240"><br><b>Bahasa dan pengaturan</b><br>Ganti bahasa lewat ikon pengaturan (gir) di pojok kanan atas, lalu pilih Bahasa: Otomatis, Indonesia, atau English.</td>
+  </tr>
+</table>
 
 ## Fitur
 
