@@ -4,11 +4,11 @@
 
 <p align="center">
   <b>Freeze background apps when you play. Pick your games, flip the switch, done.</b><br>
-  <a href="README.id.md">🇮🇩 Bahasa Indonesia</a> · <a href="CHANGELOG.md">Changelog</a>
+  <a href="README.id.md">Bahasa Indonesia</a> · <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/⬇_Download-latest_release-7fd6ff?style=for-the-badge&labelColor=0e141c" alt="Download"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-latest_release-7fd6ff?style=for-the-badge&labelColor=0e141c" alt="Download"></a>
 </p>
 
 ---
@@ -19,26 +19,26 @@ A KernelSU / APatch / Magisk module that **freezes apps instead of letting them 
 
 Pick the games you care about. When you open one, Ghostfreeze automatically freezes every other running user app, and thaws them again when you leave the game.
 
-## 🍼 How to use (super easy)
+## How to use (super easy)
 
-**Think of it like this:** your phone is a house, and your apps are people chatting noisily in the back. When you play a game you need quiet. **Ghostfreeze tells them to go to sleep** while you play, then **wakes them up** when you're done. Your game runs smoother and nothing fights it for power. 😴
+**Think of it like this:** your phone is a house, and your apps are people chatting noisily in the back. When you play a game you need quiet. **Ghostfreeze tells them to go to sleep** while you play, then **wakes them up** when you're done. Your game runs smoother and nothing fights it for power.
 
 You only need these 5 steps, **just once**:
 
-**1️⃣ Download**
+**1. Download**
 [**Tap here to download**](../../releases/latest), then get the `Ghostfreeze-vX.X.zip` file. Don't open or unzip it.
 
-**2️⃣ Install**
+**2. Install**
 Open **KernelSU** → tap **Modules** → tap the **+** button (install from storage) → pick the zip → wait until it finishes → tap **Reboot**.
 
-**3️⃣ Open Ghostfreeze**
+**3. Open Ghostfreeze**
 After your phone starts: **KernelSU → Modules → find Ghostfreeze** → tap the **WebUI** button on its card (the little window-like icon). The Ghostfreeze page opens.
 
-**4️⃣ Turn it on**
+**4. Turn it on**
 There is a **switch** in the top-right corner. Tap it until it turns **blue** and says **ON**. Under the word "Ghostfreeze" it should say **● daemon running**.
 
-**5️⃣ Pick your game**
-Tap the **Game** tab, find the game you play, and **slide its switch until it is blue**. Done! 🎉
+**5. Pick your game**
+Tap the **Game** tab, find the game you play, and **slide its switch until it is blue**. Done!
 
 ### What happens when I play?
 
@@ -128,6 +128,6 @@ Made by **SEiskyuiso**. Licensed under the [GPL-3.0](LICENSE).
 ---
 
 <p align="center">
-  <b>Done reading? Just download 👇</b><br><br>
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/⬇_Download-latest_release-7fd6ff?style=for-the-badge&labelColor=0e141c" alt="Download"></a>
+  <b>Done reading? Just download </b><br><br>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-latest_release-7fd6ff?style=for-the-badge&labelColor=0e141c" alt="Download"></a>
 </p>

@@ -4,11 +4,11 @@
 
 <p align="center">
   <b>Bekukan app di latar belakang saat bermain. Pilih game, nyalakan switch, selesai.</b><br>
-  <a href="README.md">🇬🇧 English</a> · <a href="CHANGELOG.md">Changelog</a>
+  <a href="README.md">English</a> · <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/⬇_Unduh-rilis_terbaru-7fd6ff?style=for-the-badge&labelColor=0e141c" alt="Unduh"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Unduh-rilis_terbaru-7fd6ff?style=for-the-badge&labelColor=0e141c" alt="Unduh"></a>
 </p>
 
 ---
@@ -19,26 +19,26 @@ Modul KernelSU / APatch / Magisk yang **membekukan app, bukan membiarkannya berj
 
 Pilih game yang kamu mainkan. Saat salah satunya dibuka, Ghostfreeze otomatis membekukan semua app pengguna lain yang sedang berjalan, lalu mencairkannya lagi setelah kamu keluar dari game.
 
-## 🍼 Cara pakai (gampang banget)
+## Cara pakai (gampang banget)
 
-**Bayangkan begini:** HP-mu itu rumah, dan app-app itu orang yang ngobrol berisik di belakang. Saat kamu main game, kamu butuh tenang. **Ghostfreeze menyuruh mereka tidur** selama kamu main, lalu **membangunkan mereka** lagi setelah kamu selesai. Jadi game-mu lebih lancar dan tidak ada yang rebutan tenaga HP. 😴
+**Bayangkan begini:** HP-mu itu rumah, dan app-app itu orang yang ngobrol berisik di belakang. Saat kamu main game, kamu butuh tenang. **Ghostfreeze menyuruh mereka tidur** selama kamu main, lalu **membangunkan mereka** lagi setelah kamu selesai. Jadi game-mu lebih lancar dan tidak ada yang rebutan tenaga HP.
 
 Kamu cuma perlu lakukan 5 langkah ini, **sekali saja**:
 
-**1️⃣ Unduh**
+**1. Unduh**
 [**Tekan di sini untuk mengunduh**](../../releases/latest), lalu unduh file `Ghostfreeze-vX.X.zip`. Tidak usah dibuka atau diekstrak.
 
-**2️⃣ Pasang**
+**2. Pasang**
 Buka aplikasi **KernelSU** → tekan menu **Modul** → tekan tombol **+** (pasang dari penyimpanan) → pilih file zip tadi → tunggu sampai selesai → tekan **Reboot**.
 
-**3️⃣ Buka Ghostfreeze**
+**3. Buka Ghostfreeze**
 Setelah HP menyala: **KernelSU → Modul → cari Ghostfreeze** → tekan tombol **WebUI** di kartunya (ikon seperti jendela web). Halaman Ghostfreeze akan terbuka.
 
-**4️⃣ Nyalakan**
+**4. Nyalakan**
 Di pojok kanan atas ada **switch** (saklar). Tekan sampai warnanya **biru** dan tulisannya **AKTIF**. Di bawah tulisan "Ghostfreeze" harus ada tulisan **● daemon berjalan**.
 
-**5️⃣ Pilih game-mu**
-Tekan tab **Game**, cari game yang kamu mainkan, lalu **geser tombolnya sampai biru**. Selesai! 🎉
+**5. Pilih game-mu**
+Tekan tab **Game**, cari game yang kamu mainkan, lalu **geser tombolnya sampai biru**. Selesai!
 
 ### Terus gimana pas main?
 
@@ -128,6 +128,6 @@ Dibuat oleh **SEiskyuiso**. Berlisensi [GPL-3.0](LICENSE).
 ---
 
 <p align="center">
-  <b>Sudah selesai membaca? Tinggal unduh 👇</b><br><br>
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/⬇_Unduh-rilis_terbaru-7fd6ff?style=for-the-badge&labelColor=0e141c" alt="Unduh"></a>
+  <b>Sudah selesai membaca? Tinggal unduh </b><br><br>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Unduh-rilis_terbaru-7fd6ff?style=for-the-badge&labelColor=0e141c" alt="Unduh"></a>
 </p>
