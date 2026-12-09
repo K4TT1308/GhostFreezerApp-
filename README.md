@@ -19,6 +19,49 @@ A KernelSU / APatch / Magisk module that **freezes apps instead of letting them 
 
 Pick the games you care about. When you open one, Ghostfreeze automatically freezes every other running user app, and thaws them again when you leave the game.
 
+## 🍼 How to use (super easy)
+
+**Think of it like this:** your phone is a house, and your apps are people chatting noisily in the back. When you play a game you need quiet. **Ghostfreeze tells them to go to sleep** while you play, then **wakes them up** when you're done. Your game runs smoother and nothing fights it for power. 😴
+
+You only need these 5 steps, **just once**:
+
+**1️⃣ Download**
+Tap the **Download latest release** button above and download the `Ghostfreeze-vX.X.zip` file. Don't open or unzip it.
+
+**2️⃣ Install**
+Open **KernelSU** → tap **Modules** → tap the **+** button (install from storage) → pick the zip → wait until it finishes → tap **Reboot**.
+
+**3️⃣ Open Ghostfreeze**
+After your phone starts: **KernelSU → Modules → find Ghostfreeze** → tap the **WebUI** button on its card (the little window-like icon). The Ghostfreeze page opens.
+
+**4️⃣ Turn it on**
+There is a **switch** in the top-right corner. Tap it until it turns **blue** and says **ON**. Under the word "Ghostfreeze" it should say **● daemon running**.
+
+**5️⃣ Pick your game**
+Tap the **Game** tab, find the game you play, and **slide its switch until it is blue**. Done! 🎉
+
+### What happens when I play?
+
+- **Open your game** → all other apps automatically go "to sleep".
+- **Leave the game** → everything wakes up as normal.
+
+You don't need to tap anything else. It all runs by itself.
+
+### An app that must never sleep? (like music)
+
+Tap the **Exception** tab, find the app, and slide its switch to blue. That app is **never frozen**.
+
+### Common questions
+
+- **Why doesn't WhatsApp ring while I play?** Because it's asleep. Its messages arrive after you leave the game.
+- **Nothing happens?** Check two things: the top-right switch is **blue**, and it says **● daemon running**. If it still doesn't work, **reboot** and check again.
+- **An app acts weird after waking up?** Add it to the **Exception** tab.
+- **Want to stop using it?** Turn the top-right switch off, or disable the module in KernelSU.
+- **Confused by Settings?** Leave it as is. The defaults are fine.
+- **Something broke?** Open **Settings (gear icon) → Copy report** and send it to me on Telegram or in the Issues tab.
+
+> Using **Magisk** or **APatch**? Installing works the same way (Modules → install from storage → reboot). Magisk has no built-in WebUI, so open it with the **MMRL** app.
+
 ## Features
 
 - 🎮 **Game mode**: open a game from your Game list and every other running user app is frozen automatically. Leave the game and they come back.
@@ -36,13 +79,6 @@ Pick the games you care about. When you open one, Ghostfreeze automatically free
 - **KernelSU** (WebUI built in), **APatch**, or **Magisk** (open the WebUI with [MMRL](https://github.com/MMRLApp/MMRL) / KsuWebUI, or use the CLI)
 
 > Tested on KernelSU. APatch and Magisk should work but are not tested yet; reports are welcome.
-
-## Install
-
-1. [Download the latest zip](../../releases/latest).
-2. Open your root manager → **Modules** → install from storage → pick the zip.
-3. Reboot.
-4. Open the module's **WebUI**, turn the main switch **on**, then choose your games in the **Game** tab.
 
 ## How it works
 

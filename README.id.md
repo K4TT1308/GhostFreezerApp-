@@ -19,6 +19,49 @@ Modul KernelSU / APatch / Magisk yang **membekukan app, bukan membiarkannya berj
 
 Pilih game yang kamu mainkan. Saat salah satunya dibuka, Ghostfreeze otomatis membekukan semua app pengguna lain yang sedang berjalan, lalu mencairkannya lagi setelah kamu keluar dari game.
 
+## 🍼 Cara pakai (gampang banget)
+
+**Bayangkan begini:** HP-mu itu rumah, dan app-app itu orang yang ngobrol berisik di belakang. Saat kamu main game, kamu butuh tenang. **Ghostfreeze menyuruh mereka tidur** selama kamu main, lalu **membangunkan mereka** lagi setelah kamu selesai. Jadi game-mu lebih lancar dan tidak ada yang rebutan tenaga HP. 😴
+
+Kamu cuma perlu lakukan 5 langkah ini, **sekali saja**:
+
+**1️⃣ Unduh**
+Tekan tombol **UNDUH RILIS TERBARU** di atas, lalu unduh file `Ghostfreeze-vX.X.zip`. Tidak usah dibuka atau diekstrak.
+
+**2️⃣ Pasang**
+Buka aplikasi **KernelSU** → tekan menu **Modul** → tekan tombol **+** (pasang dari penyimpanan) → pilih file zip tadi → tunggu sampai selesai → tekan **Reboot**.
+
+**3️⃣ Buka Ghostfreeze**
+Setelah HP menyala: **KernelSU → Modul → cari Ghostfreeze** → tekan tombol **WebUI** di kartunya (ikon seperti jendela web). Halaman Ghostfreeze akan terbuka.
+
+**4️⃣ Nyalakan**
+Di pojok kanan atas ada **switch** (saklar). Tekan sampai warnanya **biru** dan tulisannya **AKTIF**. Di bawah tulisan "Ghostfreeze" harus ada tulisan **● daemon berjalan**.
+
+**5️⃣ Pilih game-mu**
+Tekan tab **Game**, cari game yang kamu mainkan, lalu **geser tombolnya sampai biru**. Selesai! 🎉
+
+### Terus gimana pas main?
+
+- **Buka game-mu** → app-app lain otomatis "tidur".
+- **Keluar dari game** → semuanya bangun lagi seperti biasa.
+
+Kamu tidak perlu menekan apa-apa lagi. Semua jalan sendiri.
+
+### Ada app yang jangan sampai tidur? (misalnya musik)
+
+Tekan tab **Pengecualian**, cari app-nya, geser tombolnya sampai biru. App itu **tidak akan pernah dibekukan**.
+
+### Pertanyaan yang sering muncul
+
+- **Kok WhatsApp tidak bunyi pas aku main?** Karena dia sedang tidur. Pesannya akan masuk setelah kamu keluar dari game.
+- **Kok tidak ada yang terjadi?** Cek dua hal: switch kanan atas sudah **biru**, dan ada tulisan **● daemon berjalan**. Kalau masih tidak jalan, coba **reboot** lalu cek lagi.
+- **Ada app yang jadi error setelah dibangunkan?** Masukkan app itu ke tab **Pengecualian**.
+- **Mau berhenti memakainya?** Matikan switch kanan atas, atau matikan modulnya di KernelSU.
+- **Bingung dengan menu Pengaturan?** Biarkan saja seperti semula. Pengaturan bawaannya sudah pas.
+- **Ada yang rusak?** Buka **Pengaturan (ikon gir) → Salin laporan**, lalu kirim hasilnya ke aku di Telegram atau tulis di tab Issues.
+
+> Pakai **Magisk** atau **APatch**? Cara pasangnya sama (Modul → pasang dari penyimpanan → reboot). Bedanya, Magisk tidak punya WebUI bawaan, jadi buka WebUI-nya lewat aplikasi **MMRL**.
+
 ## Fitur
 
 - 🎮 **Mode game**: buka game dari daftar Game, semua app pengguna lain yang berjalan otomatis dibekukan. Keluar dari game, semuanya kembali.
@@ -36,13 +79,6 @@ Pilih game yang kamu mainkan. Saat salah satunya dibuka, Ghostfreeze otomatis me
 - **KernelSU** (WebUI bawaan), **APatch**, atau **Magisk** (buka WebUI lewat [MMRL](https://github.com/MMRLApp/MMRL) / KsuWebUI, atau pakai CLI)
 
 > Diuji di KernelSU. APatch dan Magisk seharusnya jalan tapi belum diuji; laporan sangat diterima.
-
-## Pemasangan
-
-1. [Unduh zip terbaru](../../releases/latest).
-2. Buka manager root → **Modul** → pasang dari penyimpanan → pilih zip.
-3. Reboot.
-4. Buka **WebUI** modul, nyalakan switch utama, lalu pilih game di tab **Game**.
 
 ## Cara kerja
 
