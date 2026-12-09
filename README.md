@@ -26,7 +26,7 @@ Pick the games you care about. When you open one, Ghostfreeze automatically free
 You only need these 5 steps, **just once**:
 
 **1️⃣ Download**
-Tap the **Download latest release** button above and download the `Ghostfreeze-vX.X.zip` file. Don't open or unzip it.
+[**Tap here to download**](../../releases/latest), then get the `Ghostfreeze-vX.X.zip` file. Don't open or unzip it.
 
 **2️⃣ Install**
 Open **KernelSU** → tap **Modules** → tap the **+** button (install from storage) → pick the zip → wait until it finishes → tap **Reboot**.
@@ -124,3 +124,10 @@ Open an issue and paste the output of **WebUI → Settings → Copy report** (or
 ## Credits and license
 
 Made by **SEiskyuiso**. Licensed under the [GPL-3.0](LICENSE).
+
+---
+
+<p align="center">
+  <b>Done reading? Just download 👇</b><br><br>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/⬇_Download-latest_release-7fd6ff?style=for-the-badge&labelColor=0e141c" alt="Download"></a>
+</p>

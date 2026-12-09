@@ -26,7 +26,7 @@ Pilih game yang kamu mainkan. Saat salah satunya dibuka, Ghostfreeze otomatis me
 Kamu cuma perlu lakukan 5 langkah ini, **sekali saja**:
 
 **1️⃣ Unduh**
-Tekan tombol **UNDUH RILIS TERBARU** di atas, lalu unduh file `Ghostfreeze-vX.X.zip`. Tidak usah dibuka atau diekstrak.
+[**Tekan di sini untuk mengunduh**](../../releases/latest), lalu unduh file `Ghostfreeze-vX.X.zip`. Tidak usah dibuka atau diekstrak.
 
 **2️⃣ Pasang**
 Buka aplikasi **KernelSU** → tekan menu **Modul** → tekan tombol **+** (pasang dari penyimpanan) → pilih file zip tadi → tunggu sampai selesai → tekan **Reboot**.
@@ -124,3 +124,10 @@ Buat issue dan tempel hasil **WebUI → Pengaturan → Salin laporan** (atau `su
 ## Kredit dan lisensi
 
 Dibuat oleh **SEiskyuiso**. Berlisensi [GPL-3.0](LICENSE).
+
+---
+
+<p align="center">
+  <b>Sudah selesai membaca? Tinggal unduh 👇</b><br><br>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/⬇_Unduh-rilis_terbaru-7fd6ff?style=for-the-badge&labelColor=0e141c" alt="Unduh"></a>
+</p>
