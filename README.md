@@ -57,10 +57,24 @@ Tap the **Exception** tab, find the app, and slide its switch to blue. That app 
 - **Nothing happens?** Check two things: the top-right switch is **blue**, and it says **● daemon running**. If it still doesn't work, **reboot** and check again.
 - **An app acts weird after waking up?** Add it to the **Exception** tab.
 - **Want to stop using it?** Turn the top-right switch off, or disable the module in KernelSU.
+- **Want to change the language?** Tap the settings icon (gear) at the top right, then pick **Language**: Auto, Indonesia or English.
 - **Confused by Settings?** Leave it as is. The defaults are fine.
 - **Something broke?** Open **Settings (gear icon) → Copy report** and send it to me on Telegram or in the Issues tab.
 
 > Using **Magisk** or **APatch**? Installing works the same way (Modules → install from storage → reboot). Magisk has no built-in WebUI, so open it with the **MMRL** app.
+
+## What it looks like
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><img src="ss-game.png" width="240"><br><b>Game</b><br>Add the games you want.</td>
+    <td align="center" width="50%"><img src="ss-freeze.png" width="240"><br><b>Freeze</b><br>Add the apps you want frozen while you play.</td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="ss-except.png" width="240"><br><b>Exception</b><br>Pick the apps that should keep running while you play.</td>
+    <td align="center" width="50%"><img src="ss-settings.png" width="240"><br><b>Language and settings</b><br>Change the language with the settings icon (gear) at the top right, then pick Language: Auto, Indonesia or English.</td>
+  </tr>
+</table>
 
 ## Features
 
